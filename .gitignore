@@ -1,0 +1,104 @@
+# ========================
+# Node.js / NPM
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+package-lock.json
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# ========================
+# Build Outputs
+# ========================
+dist/
+dist-ssr/
+build/
+out/
+.output/
+*.local
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+*.log.*
+vite_startup.log
+
+# ========================
+# OS Generated Files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# IDE / Editor Files
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+
+# ========================
+# MongoDB Data
+# ========================
+mongodb_data/
+
+# ========================
+# Uploads / User Content
+# ========================
+backend/uploads/
+server/uploads/
+
+# ========================
+# SSL Certificates (sensitive)
+# ========================
+backend/certs/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# ========================
+# Cache
+# ========================
+.cache/
+.parcel-cache/
+.vite/
+*.tsbuildinfo
+
+# ========================
+# Testing
+# ========================
+coverage/
+.nyc_output/
+
+# ========================
+# Misc
+# ========================
+*.zip
+*.tar.gz
+*.rar
